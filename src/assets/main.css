@@ -1,0 +1,23 @@
+@import './base.css';
+
+/* Reset minimale e layout full-width per l'app */
+#app {
+  max-width: 100%;
+  margin: 0;
+  padding: 0;
+  font-weight: normal;
+}
+
+/* Link base */
+a {
+  text-decoration: none;
+  color: inherit;
+}
+
+/* Evita layout a due colonne del template Vite */
+@media (min-width: 1024px) {
+  body {
+    display: block;
+    place-items: initial;
+  }
+}
