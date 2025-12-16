@@ -2,6 +2,8 @@
 
 Frontend Vue.js 3 per la piattaforma ecommerce Brinmalte, costruito con PrimeVue.
 
+> **Repository**: [https://github.com/Didap/brinmalte-front.git](https://github.com/Didap/brinmalte-front.git)
+
 ## 🚀 Tecnologie
 
 - **Vue.js 3** - Framework JavaScript progressivo
